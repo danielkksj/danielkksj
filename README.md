@@ -49,15 +49,3 @@
   <img src="https://img.shields.io/badge/PyCharm-000000?style=for-the-badge&logo=pycharm&logoColor=white">
   <img src="https://img.shields.io/badge/Dev--C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white">
 </p>
-
----
-
-## 🧠 Conhecimentos
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Algoritmos-000000?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Estruturas%20de%20Dados-00599C?style=for-the-badge">
-  <img src="https://img.shields.io/badge/POO-512BD4?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Banco%20de%20Dados-4479A1?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Sistemas%20Operacionais-333333?style=for-the-badge">
-</p>
