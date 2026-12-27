@@ -43,14 +43,6 @@
 
 ---
 
-## 📊 Atividade
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=danielkksj&locale=pt_BR&hide_border=true&theme=github-dark-blue" alt="Sequência de contribuições" />
-</p>
-
----
-
 ## 🐍 Minhas contribuições
 
 <p align="center">
