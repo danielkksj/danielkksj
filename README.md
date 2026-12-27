@@ -1,19 +1,23 @@
 <h1 align="center">👋 Olá, eu sou Daniel Rodrigues Ortiz</h1>
 
 <h3 align="center">
-  Estudante de Ciência da Computação • Desenvolvedor • Tecnologia
+  Estudante de Ciência da Computação • Desenvolvedor Full Stack
 </h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&center=true&vCenter=true&width=650&lines=Computer+Science+Student;C+%7C+C%2B%2B+%7C+C%23+%7C+Java;JavaScript+%7C+Python;Algorithms+%26+Data+Structures" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Computer+Science+Student;TypeScript+%7C+Next.js+%7C+PostgreSQL;C+%7C+C%2B%2B+%7C+C%23+%7C+Java+%7C+Python;Algorithms+%26+Data+Structures" alt="Texto digitando" />
+</p>
+
+<p align="center">
+  📍 Presidente Prudente - SP &nbsp;•&nbsp; 🎓 Unoeste
 </p>
 
 ---
 
 ## 👨‍💻 Sobre mim
 
-🎓 Estudante de **Ciência da Computação**  
-💻 Desenvolvendo conhecimentos em **C, C++, C#, Java, JavaScript e Python**  
+🎓 Estudante de **Ciência da Computação** na **Unoeste**  
+🌐 Desenvolvendo aplicações web com **TypeScript, Next.js e PostgreSQL**  
 🧠 Interesse em **algoritmos, estruturas de dados, bancos de dados e desenvolvimento de software**  
 🚀 Buscando evoluir constantemente através de projetos e novos desafios
 
@@ -22,30 +26,37 @@
 ## 💻 Linguagens
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,cs,java,js,python" />
+  <img src="https://skillicons.dev/icons?i=ts,js,c,cpp,cs,java,python,html,css&perline=9" alt="Linguagens" />
 </p>
+
+## 🌐 Web e banco de dados
 
 <p align="center">
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white">
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white">
-  <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
+  <img src="https://skillicons.dev/icons?i=nextjs,react,nodejs,tailwind,postgres,cloudflare,vercel&perline=7" alt="Web e banco de dados" />
 </p>
-
----
 
 ## 🛠️ Ferramentas e IDEs
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=vscode,visualstudio,idea,pycharm,git,github" />
+  <img src="https://skillicons.dev/icons?i=vscode,visualstudio,idea,pycharm,git,github&perline=6" alt="Ferramentas" />
 </p>
 
+---
+
+## 📊 Atividade
+
 <p align="center">
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white">
-  <img src="https://img.shields.io/badge/Visual%20Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white">
-  <img src="https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white">
-  <img src="https://img.shields.io/badge/PyCharm-000000?style=for-the-badge&logo=pycharm&logoColor=white">
-  <img src="https://img.shields.io/badge/Dev--C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white">
+  <img src="https://streak-stats.demolab.com?user=danielkksj&locale=pt_BR&hide_border=true&theme=github-dark-blue" alt="Sequência de contribuições" />
+</p>
+
+---
+
+## 🐍 Minhas contribuições
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielkksj/danielkksj/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielkksj/danielkksj/output/github-snake.svg" />
+    <img alt="Cobrinha comendo as contribuições" src="https://raw.githubusercontent.com/danielkksj/danielkksj/output/github-snake.svg" />
+  </picture>
 </p>
